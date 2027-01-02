@@ -1,1 +1,1 @@
-Testing branch protection
+Branch protection test
